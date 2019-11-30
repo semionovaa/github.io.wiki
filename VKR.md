@@ -13,7 +13,7 @@
 
 **Точка зрения** - директор магазина швейной продукции<br>
 
-![none](https://github.com/semionovaa/VKR/blob/master/%D0%900.png) <br>     
+![none](https://github.com/semionovaa/VKR/blob/master/1.png) <br>     
 
 ![none](https://github.com/semionovaa/VKR/blob/master/2.png)                        
 
