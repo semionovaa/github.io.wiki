@@ -15,5 +15,7 @@
 
 ![none](https://github.com/semionovaa/VKR/blob/master/1..png) <br>     
 
-![none](https://github.com/semionovaa/VKR/blob/master/2.png)                       
+![none](https://github.com/semionovaa/VKR/blob/master/2.png)<br>    
+
+![none](https://github.com/semionovaa/VKR/blob/master/3.png)  <br>                 
 
