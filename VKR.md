@@ -22,7 +22,7 @@
 
 Ветка А0: 
 
-![none](https://github.com/semionovaa/VKR/blob/master/2!.png)<br>    
+![none](https://github.com/semionovaa/VKR/blob/master/2!!.png)<br>    
 
 Ветка А1: 
 
@@ -30,7 +30,7 @@
 
 Ветка А3: 
 
-![none](https://github.com/semionovaa/VKR/blob/master/%D0%A0%D0%B5%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F%20%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%B0!.png)<br>
+![none](https://github.com/semionovaa/VKR/blob/master/%D0%A0%D0%B5%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F%20%D0%A2%D0%BE%D1%80%D0%BE%D0%B2%D0%B0.png)<br>
 
 Ветка А4: 
 
@@ -49,8 +49,14 @@
 
 Ветка А31:
 
+[none]! (https://github.com/semionovaa/VKR/blob/master/%D0%9031.png)
+
 Ветка А32:
 
+[none]! (https://github.com/semionovaa/VKR/blob/master/%D0%9032.png)
+
 Ветка А33:
+
+[none]! (https://github.com/semionovaa/VKR/blob/master/%D0%9033.png)
 
 
