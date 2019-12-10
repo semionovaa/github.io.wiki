@@ -57,6 +57,6 @@
                                                                 
 Ветка А33:
             
-![none](https://github.com/semionovaa/VKR/blob/master/%D0%9033.png)                                   
+![none](https://github.com/semionovaa/VKR/blob/master/%D0%9033!!!!!!!.png)                                   
                            
 
