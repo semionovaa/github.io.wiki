@@ -49,14 +49,14 @@
 
 Ветка А31:
 
-[none]! (https://github.com/semionovaa/VKR/blob/master/%D0%9031.png)
+[none]! (https://github.com/semionovaa/VKR/blob/master/%D0%9031.png)                           
 
 Ветка А32:
 
-[none]! (https://github.com/semionovaa/VKR/blob/master/%D0%9032.png)
-
+[none]! (https://github.com/semionovaa/VKR/blob/master/%D0%9032.png)                  
+            
 Ветка А33:
 
-[none]! (https://github.com/semionovaa/VKR/blob/master/%D0%9033.png)
+[none]! (https://github.com/semionovaa/VKR/blob/master/%D0%9033.png)                                   
 
 
