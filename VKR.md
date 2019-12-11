@@ -82,12 +82,10 @@
 2. Загрузка модели и диаграммы классов в репозиторий
 * Завершение идентификации всех модулей:
 
-![none](http://www.plantuml.com/plantuml/png/VLFDZjCm43wldyBgVT-0mx8BPxYjX7fn4ujOIUoLxLN53nAqe1wAL757GaXSaQAgWQYbuHN6RyIqavz659I3xM---VpDZ7FblB3-Fi-OIvM-4rRaFCg4S_mLkxWMKVhScdiTtvZCM7wRA2_PnKDhpPIGwmmfI3GsblOKUiD8vR7soh_Wml4HV8OQDc4EEwX6h8dVAXsRASM_mpQyXGBs-1LXnSDxg17u1SMeOJ-rIdiYVu4oB90s-oVvoSIAYV6fe8HFgFmJ2WuRkY8imuVEnascPAlyhHKQQ_YDknhMKEAwXGgHYkDnZy0xA76jmcgiESQmg0E0VZe3pqGgNlA_HUlEwuuqe4GKlS6MF7OLt6N2YpEkZesSDRv-mAQNmHLBh96oEpGdp5kjHyRzhxw1Hf--x3jlOd56O1sMc7gWVkHz2LrVuMiYe_JinCQw7ndk5tW_vc8cQzxCWzUNb-tx663q2WPGDsl6A8DW6kifH4CP8DJb0OJD6cPH-OmThoQ8IcES9IgMF9VvH5f7XqZPA9Djm2ScTknAwXX_ipy0)
-* [Код UML для модулей](https://github.com/semionovaa/VKR/blob/master/3%20%D0%BA%D0%B0%D1%80%D1%82%D0%B8%D0%BD%D0%BA%D0%B00.txt)
+![none](http://www.plantuml.com/plantuml/png/VPFTwjem6CQF_xcAuFd_3dRWT3lUpeJXITQ6DRHD98d8FWQR2Zjmu0qCnc2d0n4xIvtr5jxSqLwRrbfMXaZCxtbyV3_iq5YcxJnDY8c5d37DKXeap1ZwdZoCM12_qMekmx5AbAQJI5XE7fvghHQUZ1Aqe57faEjxz97ubEVI2lkMCaC7y0rAEBWLd20Va5gV21cgXTT_GU4-mGxE-DgvBNLhA17yWTsWTh_KGbfl_WwP-uAsPO-vTeyJmHlxpqQTIhZWfnBsaE5PG8uaftWz8_WC6PwvsqubHGqhlGAtR4junMBsZluRMjuAEFaCo90UiPq2tySsuCKiOPRrL5LDPrdNzHiETp7O8aNvWjdOiLirMS-K-Lz_dOpswvjsd2faFG5xju53PVrAsnPkSuKV4G_YtZLCfLktGQXaK5GR8VKVuSc7nyTcwHtcLqk8rppp2-oWQlmTukVPGTUnT81lb93gHppoJH1A8X5oclBqDTV6NmAXWuGtWerKQCYGon2Vahy0)
+* [Код UML для модулей](https://github.com/semionovaa/VKR/blob/master/3%20%D0%BA%D0%B0%D1%80%D1%82%D0%B8%D0%BD%D0%BA%D0%B00%3D.txt)
 
-![none](http://www.plantuml.com/plantuml/png/LOy_JiCm5CRd-XHMzzw0eJJSW069pTWMYUp4wDaH4d-aAe0OEdL2OkC66L8r2eGpFDy88oSX31w-z_kzfyzhwnYuCjV4ggouOS1ooZMpbjwJnOPnTGscB4HYj05waMPEaiKfWBcDauqEIX0D20dpqICXySpcZ39BbxXdUCIQOeCrzjZxdNzPZawYCrcuwBtZ9xPu24Qr7F2vqan4-e5Tu3Ks4pCEHlJjAx_rJzXWZorsevAaKl71yQzu-3jyoHIxY-GDQ-p2Eywsk9gs_DvNr3zZwxVuvNUXEGaVEtbOhORolp7cs7QMZOCfnJ9JZ0t-KQu89Mac9CrbVYN1ni0pu5gEmAL6MBAMXIXp_GC0)
 
-* [Код UML для модулей](https://github.com/semionovaa/VKR/blob/master/4%20%D0%BA%D0%B0%D1%80%D1%82%D0%B8%D0%BD%D0%BA%D0%B0.txt)
 
 1. Построение ERD (диаграммы классов без атрибутов) для всех модулей
 2. Загрузка модели и диаграммы классов в репозиторий
