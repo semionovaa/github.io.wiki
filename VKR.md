@@ -76,9 +76,13 @@
 
 ![none](http://www.plantuml.com/plantuml/png/XPBDRXCn58NNzLECikyRiEYFaEW2KIcBRhenCqvdbB4ziZr54I3rXu8GY1VWf_060He8IJEymlKRSKPE1eigP3FIt7FkvtDzlMCTDwwM9RF3GbNSS9ca9RSsUSgszdWwF36wLjc-BhL9ZlB22RQrQun-4Yfx9ImmQfC94vUUiq2vhrpXHWctIOy-KqDpclROKZiKkYf5qDxxTtG3RIazv6dELM6b3V87clWh6jE2flIJRlsR3j9tV33eZwmJCbY_KECl_9c_1A-rp_vI3zH06ybTeLM_hYfjd8qxF_aBz4neVgpGj_0lG3gZMnhxb_XlG5lW-mlgRshWX1VwZ_Y4GwDF2rn505u3S0xecBxvrssKBlK3mRD7WoDkHAvhAuBz8qvw1VFSlmt9UzsCseYX49KmtNN0CQ4Rd8uC7VP0dGe5ysXVAsTq6KzttMRsvpHj8w4NSnqh_CzeZZDRPGR7TsfGlKIEIHjybM0tJNMDLQgJZKZwYlOhW308geYt3isMZ-FUi-tjrME8Q_4hO2mOWX0lFHQw-sTHQolyP_MCnRJW_dSzTotnJXXRIm_UDMlPr7RdqXdBCLmYXNmiZ0q_QM7IKgm4b-lCiXsXibgMVm00)
 
-* [Код UML для ролей]
-(https://github.com/semionovaa/VKR/blob/master/2%20%D0%BA%D0%B0%D1%80%D1%82%D0%B8%D0%BD%D0%BA%D0%B0.txt)
+* [Код UML для ролей](https://github.com/semionovaa/VKR/blob/master/2%20%D0%BA%D0%B0%D1%80%D1%82%D0%B8%D0%BD%D0%BA%D0%B0.txt)
 
 1. Построение ERD (диаграммы классов без атрибутов) для всех ролей
 2. Загрузка модели и диаграммы классов в репозиторий
 * Завершение идентификации всех модулей:
+
+![none](http://www.plantuml.com/plantuml/png/VP9DJy8m6CVFz5CqtFa67X3qh3SImwLkZInqBMbBY2yc2jumuGjuz6go4905P7o5fz_81xe1YyGiIzlV_-b_pylgnZ9j-x4WfXl97jCife5Wnj17Kccme7kdLL-6JIMKfgrEP3cfd6kj1fuq18PWeD8XryVecNYNIsaZUq-PeLNuW0ncRWGhIAiarrkH3DN0wr-mT2-Gm1gVn4seUuCCmGya-_2cYBYqFlopKDiIDhZBO0fpN9UG8aaf7jS8Nc6EQ-ecRKbHmuzlWHkYQsvwmxhiWVurpVO9hBm7p94kCCCblek3mLLFCCjEPBKhU9ZdzGsp8niiaQAyGU_43TseyBfGvh_wIXw7w-FY-hLM8JjXC7LZcEr2t-cX1EmhoITqzbIh5TCWn6yyz3q_HhvZ9U9RK4BRIah0vqP89mevZNbyoxNnXo3IWU25O3igDAJEPOZ_vIy0)
+* [Код UML для модулей](https://github.com/semionovaa/VKR/blob/master/3%20%D0%BA%D0%B0%D1%80%D1%82%D0%B8%D0%BD%D0%BA%D0%B0.txt)
+Построение ERD (диаграммы классов без атрибутов) для всех модулей
+Загрузка модели и диаграммы классов в репозиторий
