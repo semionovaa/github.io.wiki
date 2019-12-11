@@ -82,8 +82,12 @@
 2. Загрузка модели и диаграммы классов в репозиторий
 * Завершение идентификации всех модулей:
 
-![none](http://www.plantuml.com/plantuml/png/VP9DJy8m6CVFz5CqtFa67X3qh3SImwLkZInqBMbBY2yc2jumuGjuz6go4905P7o5fz_81xe1YyGiIzlV_-b_pylgnZ9j-x4WfXl97jCife5Wnj17Kccme7kdLL-6JIMKfgrEP3cfd6kj1fuq18PWeD8XryVecNYNIsaZUq-PeLNuW0ncRWGhIAiarrkH3DN0wr-mT2-Gm1gVn4seUuCCmGya-_2cYBYqFlopKDiIDhZBO0fpN9UG8aaf7jS8Nc6EQ-ecRKbHmuzlWHkYQsvwmxhiWVurpVO9hBm7p94kCCCblek3mLLFCCjEPBKhU9ZdzGsp8niiaQAyGU_43TseyBfGvh_wIXw7w-FY-hLM8JjXC7LZcEr2t-cX1EmhoITqzbIh5TCWn6yyz3q_HhvZ9U9RK4BRIah0vqP89mevZNbyoxNnXo3IWU25O3igDAJEPOZ_vIy0)
+![none](http://www.plantuml.com/plantuml/png/VLFDZjCm43wldyBgVT-0mx8BPxYjX7fn4ujOIUoLxLN53nAqe1wAL757GaXSaQAgWQYbuHN6RyIqavz659I3xM---VpDZ7FblB3-Fi-OIvM-4rRaFCg4S_mLkxWMKVhScdiTtvZCM7wRA2_PnKDhpPIGwmmfI3GsblOKUiD8vR7soh_Wml4HV8OQDc4EEwX6h8dVAXsRASM_mpQyXGBs-1LXnSDxg17u1SMeOJ-rIdiYVu4oB90s-oVvoSIAYV6fe8HFgFmJ2WuRkY8imuVEnascPAlyhHKQQ_YDknhMKEAwXGgHYkDnZy0xA76jmcgiESQmg0E0VZe3pqGgNlA_HUlEwuuqe4GKlS6MF7OLt6N2YpEkZesSDRv-mAQNmHLBh96oEpGdp5kjHyRzhxw1Hf--x3jlOd56O1sMc7gWVkHz2LrVuMiYe_JinCQw7ndk5tW_vc8cQzxCWzUNb-tx663q2WPGDsl6A8DW6kifH4CP8DJb0OJD6cPH-OmThoQ8IcES9IgMF9VvH5f7XqZPA9Djm2ScTknAwXX_ipy0)
 * [Код UML для модулей](https://github.com/semionovaa/VKR/blob/master/3%20%D0%BA%D0%B0%D1%80%D1%82%D0%B8%D0%BD%D0%BA%D0%B0.txt)
+
+![none]()
+
+* [Код UML для модулей]()
 
 1. Построение ERD (диаграммы классов без атрибутов) для всех модулей
 2. Загрузка модели и диаграммы классов в репозиторий
