@@ -30,7 +30,7 @@
 
 Ветка А3: 
 
-![none](https://github.com/semionovaa/VKR/blob/master/%D0%A0%D0%B5%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F%20%D0%A2%D0%BE%D1%80%D0%BE%D0%B2%D0%B0.png)<br>
+![none](https://github.com/semionovaa/VKR/blob/master/%D0%A0%D0%B5%D0%B0%D0%BB%20%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%B0.png)<br>
 
 Ветка А4: 
 
@@ -57,7 +57,7 @@
                                                                 
 Ветка А33:
             
-![none](https://github.com/semionovaa/VKR/blob/master/%D0%9033!!!!!!!.png)    
+![none](https://github.com/semionovaa/VKR/blob/master/%D0%9033!!.png)    
 
 **3.** Определение типа каждого блока в DFD (экранная форма, печатная форма, модуль обработки). <br>
 Определение типа каждого хранилища в DFD (файл, таблица БД, структура в памяти, внешний сервис) - БД.        
@@ -74,9 +74,9 @@
 2. Загрузка модели и диаграммы классов в репозиторий
 * Завершение идентификации всех ролей:
 
-![none](http://www.plantuml.com/plantuml/png/XPBDRXCn58NNzLECikyRiEYFaEW2KIcBRhenCqvdbB4ziZr54I3rXu8GY1VWf_060He8IJEymlKRSKPE1eigP3FIt7FkvtDzlMCTDwwM9RF3GbNSS9ca9RSsUSgszdWwF36wLjc-BhL9ZlB22RQrQun-4Yfx9ImmQfC94vUUiq2vhrpXHWctIOy-KqDpclROKZiKkYf5qDxxTtG3RIazv6dELM6b3V87clWh6jE2flIJRlsR3j9tV33eZwmJCbY_KECl_9c_1A-rp_vI3zH06ybTeLM_hYfjd8qxF_aBz4neVgpGj_0lG3gZMnhxb_XlG5lW-mlgRshWX1VwZ_Y4GwDF2rn505u3S0xecBxvrssKBlK3mRD7WoDkHAvhAuBz8qvw1VFSlmt9UzsCseYX49KmtNN0CQ4Rd8uC7VP0dGe5ysXVAsTq6KzttMRsvpHj8w4NSnqh_CzeZZDRPGR7TsfGlKIEIHjybM0tJNMDLQgJZKZwYlOhW308geYt3isMZ-FUi-tjrME8Q_4hO2mOWX0lFHQw-sTHQolyP_MCnRJW_dSzTotnJXXRIm_UDMlPr7RdqXdBCLmYXNmiZ0q_QM7IKgm4b-lCiXsXibgMVm00)
+![none](http://www.plantuml.com/plantuml/png/VO_DJZen5CNNtATesFC6_mL_Z8aRFn8MhElCnPdGJirjHqFKX8-DRerB4tq4Oy0W1fxXzeqiT41muQP9p_cTUyzjMYV9bLg1xUN5fIIfHQAajU86QYsPz2x8b4LwO9GXqSboXr3xJsIkez9I0GcWeHHfLxg3EEMmSBdh2sb5dLzvoLyygmDKPjl9RhVTjmvr91vvmLD_7zuPVme_vAKV-O4VysGjpUjLy8pCLHusRbD-l09voei_ibNu26Lwskr8mioK5kECbu0F_OZV-Dq_xE77M60QeUVrWYbF-2FK76pQdCWaYy0JpzOjvc7ISWL0TV-_sqPZxzmzOtiEm2uJpTzr0RRuoe_RVxGenj80a0LHQDJdI3P-afmIXHl3PIQrqCGYBRNw1W00)
 
-* [Код UML для ролей](https://github.com/semionovaa/VKR/blob/master/2%20%D0%BA%D0%B0%D1%80%D1%82%D0%B8%D0%BD%D0%BA%D0%B0.txt)
+* [Код UML для ролей](https://github.com/semionovaa/VKR/blob/master/2%20%D0%BA%D0%B0%D1%80%D1%82%D0%B8%D0%BD%D0%BA%D0%B0!.txt)
 
 1. Построение ERD (диаграммы классов без атрибутов) для всех ролей
 2. Загрузка модели и диаграммы классов в репозиторий
