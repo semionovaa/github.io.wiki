@@ -74,7 +74,7 @@
 2. Загрузка модели и диаграммы классов в репозиторий
 * Завершение идентификации всех ролей:
 
-![none](http://www.plantuml.com/plantuml/png/VOz1IWCn58RNVQS8i-yDNDIAu4OKkkWwJjuuGvE9l6IKee9jDxhr0keDH2nKfJt3ouqSpJXqHDm4yl_V__E_WVEIV6Kqk4bHdacIHgHQEYSkeJUKwUIKR5MgFQijYN5UU8JUBf6zYCfGrqWDMb98sz8rn9RzqXT-AgGJ2J_oXZzubG0qviZBB1jDdKSJYNjUypBSrk-AtqIOyIRCmqrOyEktz9uqmMEovuL2QbDXyGNoajV_P9lm0Kfrb8qbOMuhXx7ZeSPdOSxF_1BkElWXbgWYzFH7PtFWpbM_txcdOxHx0RQPQFxU0z3Y4OWB022lHM7Gd22v-4aBIZN-63wtoi40IrKP_Ga0)
+![none](http://www.plantuml.com/plantuml/png/TP1BIWD148RNgLCqsUS6Bc94SEC3iiZ6JJlTSORCJ4jtZn9Ko4D4jnx0nms26Cd3Z5Uelf6Lz1WpGZO5zV_VNrHLtLYkRPR4O3fHUi4rJrWGSsFODLGQFEYSQvMbOa_5IhDM65a9bLsjrPLN6Z4X12ejfDwKRi5FsKzjPBkC6rR5LynnZfCgG64sBM-tcrrZPUA99rpWs3rGdU2KkJxcRk1wReWVAsbMBO8dMbr6GkfroWsN88u9svujmWUIY-DsYsiPgin8F-E5yBuRu0ZVtMC9FvIf51vwsxRF4Gz2Zpox0PbZd3Fo5-wE4Ztymf6xfpvVhaTrUfhYD-O44ah-9yvMRocUjNDJgvL-KpBMjmDiCjxyVnl06b_wVj4_pOl-GW08IMI9JCwaDhu98Xt4yjUmeH86wZ8LMHB_0000)
 
 * [Код UML для ролей](https://github.com/semionovaa/VKR/blob/master/2%20%D0%BA%D0%B0%D1%80%D1%82%D0%B8%D0%BD%D0%BA%D0%B0!.txt)
 
