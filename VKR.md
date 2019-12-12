@@ -22,15 +22,15 @@
 
 Ветка А0: 
 
-![none](https://github.com/semionovaa/VKR/blob/master/2O.png)<br>    
+![none](https://github.com/semionovaa/VKR/blob/master/%D0%900_.png)<br>    
 
 Ветка А1: 
 
-![none](https://github.com/semionovaa/VKR/blob/master/%D0%97%D0%B0%D0%BA%D1%83%D0%BF%D0%BA%D0%B03.png)  <br> 
+![none](https://github.com/semionovaa/VKR/blob/master/%D0%901_.png)  <br> 
 
 Ветка А3: 
 
-![none](https://github.com/semionovaa/VKR/blob/master/%D0%A0%D0%B5%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F%20%D1%8F.png)<br>
+![none](https://github.com/semionovaa/VKR/blob/master/%D0%903_.png)<br>
 
 Ветка А4: 
 
@@ -49,15 +49,15 @@
 
 Ветка А31:
 
-![none](https://github.com/semionovaa/VKR/blob/master/V_31%2B.png)                           
+![none](https://github.com/semionovaa/VKR/blob/master/%D0%9031_.png)                           
                         
 Ветка А32:
 
-![none](https://github.com/semionovaa/VKR/blob/master/V_A32.png)                  
+![none](https://github.com/semionovaa/VKR/blob/master/%D0%9033_.png)                  
                                                                 
 Ветка А33:
             
-![none](https://github.com/semionovaa/VKR/blob/master/V_A33.png)    
+![none](https://github.com/semionovaa/VKR/blob/master/%D0%9034_.png)    
 
 **3.** Определение типа каждого блока в DFD (экранная форма, печатная форма, модуль обработки). <br>
 Определение типа каждого хранилища в DFD (файл, таблица БД, структура в памяти, внешний сервис) - БД.        
