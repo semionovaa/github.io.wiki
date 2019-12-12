@@ -16,25 +16,25 @@
 # Лабораторная работа №4
 Создание контекстной диаграммы и диаграммы уровня A0 c 4 блоками
 
-![none](https://github.com/semionovaa/VKR/blob/master/1!.png) <br>  
+![none](https://github.com/semionovaa/VKR/blob/master/1P.png) <br>  
    
 Декомпозиция автоматизируемых блоков до уровня, прямо сопоставляемого с программными модулями
 
 Ветка А0: 
 
-![none](https://github.com/semionovaa/VKR/blob/master/2!!.png)<br>    
+![none](https://github.com/semionovaa/VKR/blob/master/2O.png)<br>    
 
 Ветка А1: 
 
-![none](https://github.com/semionovaa/VKR/blob/master/%D0%97%D0%B0%D0%BA%D1%83%D0%BF%D0%BA%D0%B0!.png)  <br> 
+![none](https://github.com/semionovaa/VKR/blob/master/%D0%97%D0%B0%D0%BA%D1%83%D0%BF%D0%BA%D0%B03.png)  <br> 
 
 Ветка А3: 
 
-![none](https://github.com/semionovaa/VKR/blob/master/%D0%A0%D0%B5%D0%B0%D0%BB%20%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%B0.png)<br>
+![none](https://github.com/semionovaa/VKR/blob/master/%D0%A0%D0%B5%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F%20%D1%8F.png)<br>
 
 Ветка А4: 
 
-![none](https://github.com/semionovaa/VKR/blob/master/%D0%BC%D0%BE%D0%BD%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%BD%D0%B3.png)<br>
+![none](https://github.com/semionovaa/VKR/blob/master/%D0%9C%D0%BE%D0%BD%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%BD%D0%B34.png)<br>
 
 # Лабораторная работа №5
 
@@ -49,15 +49,15 @@
 
 Ветка А31:
 
-![none](https://github.com/semionovaa/VKR/blob/master/%D0%9031.png)                           
+![none](https://github.com/semionovaa/VKR/blob/master/V_A31.png)                           
                         
 Ветка А32:
 
-![none](https://github.com/semionovaa/VKR/blob/master/%D0%9032.png)                  
+![none](https://github.com/semionovaa/VKR/blob/master/V_A32.png)                  
                                                                 
 Ветка А33:
             
-![none](https://github.com/semionovaa/VKR/blob/master/%D0%9033!!.png)    
+![none](https://github.com/semionovaa/VKR/blob/master/V_A33.png)    
 
 **3.** Определение типа каждого блока в DFD (экранная форма, печатная форма, модуль обработки). <br>
 Определение типа каждого хранилища в DFD (файл, таблица БД, структура в памяти, внешний сервис) - БД.        
