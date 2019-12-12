@@ -49,7 +49,7 @@
 
 Ветка А31:
 
-![none](https://github.com/semionovaa/VKR/blob/master/V_A31.png)                           
+![none](https://github.com/semionovaa/VKR/blob/master/V_31%2B.png)                           
                         
 Ветка А32:
 
