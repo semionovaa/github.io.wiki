@@ -85,12 +85,10 @@
 ![none](http://www.plantuml.com/plantuml/png/VPFTwjem6CQF_xcAuFd_3dRWT3lUpeJXITQ6DRHD98d8FWQR2Zjmu0qCnc2d0n4xIvtr5jxSqLwRrbfMXaZCxtbyV3_iq5YcxJnDY8c5d37DKXeap1ZwdZoCM12_qMekmx5AbAQJI5XE7fvghHQUZ1Aqe57faEjxz97ubEVI2lkMCaC7y0rAEBWLd20Va5gV21cgXTT_GU4-mGxE-DgvBNLhA17yWTsWTh_KGbfl_WwP-uAsPO-vTeyJmHlxpqQTIhZWfnBsaE5PG8uaftWz8_WC6PwvsqubHGqhlGAtR4junMBsZluRMjuAEFaCo90UiPq2tySsuCKiOPRrL5LDPrdNzHiETp7O8aNvWjdOiLirMS-K-Lz_dOpswvjsd2faFG5xju53PVrAsnPkSuKV4G_YtZLCfLktGQXaK5GR8VKVuSc7nyTcwHtcLqk8rppp2-oWQlmTukVPGTUnT81lb93gHppoJH1A8X5oclBqDTV6NmAXWuGtWerKQCYGon2Vahy0)
 * [Код UML для модулей](https://github.com/semionovaa/VKR/blob/master/3%20%D0%BA%D0%B0%D1%80%D1%82%D0%B8%D0%BD%D0%BA%D0%B00%3D.txt)
 
-
-
 1. Построение ERD (диаграммы классов без атрибутов) для всех модулей
 2. Загрузка модели и диаграммы классов в репозиторий
 
-#Расчёт эффекта от проекта
+# Расчёт эффекта от проекта
 
 Расчёт эффекта от проекта, выполненный с точки зрения директора магазина швейных изделий путем сравнения трудозатрат с учетом отсутствия системы автоматизации определения предпочтений клиента и с учетом использования ИС, серверная часть которой была описана в рамках данного курсового проекта:
 
