@@ -30,7 +30,7 @@
 
 Ветка А3: 
 
-![none](https://github.com/semionovaa/VKR/blob/master/%D0%903_.png)<br>
+![none](https://github.com/semionovaa/VKR/blob/master/%D0%903__.png)<br>
 
 Ветка А4: 
 
@@ -49,15 +49,15 @@
 
 Ветка А31:
 
-![none](https://github.com/semionovaa/VKR/blob/master/%D0%9031_.png)                           
+![none](https://github.com/semionovaa/VKR/blob/master/%D0%9031__.png)                           
                         
 Ветка А32:
 
-![none](https://github.com/semionovaa/VKR/blob/master/%D0%9033_.png)                  
+![none](https://github.com/semionovaa/VKR/blob/master/%D0%9032__.png)                  
                                                                 
 Ветка А33:
             
-![none](https://github.com/semionovaa/VKR/blob/master/%D0%9034_.png)    
+![none](https://github.com/semionovaa/VKR/blob/master/%D0%9033.png)    
 
 **3.** Определение типа каждого блока в DFD (экранная форма, печатная форма, модуль обработки). <br>
 Определение типа каждого хранилища в DFD (файл, таблица БД, структура в памяти, внешний сервис) - БД.        
